@@ -1,10 +1,16 @@
 {
 	"name": "Timer",
 	"plugin-id": "Text",
-	"sid": 643858751861582,
+	"sid": 838469195268713,
 	"isGlobal": false,
 	"editorNewInstanceIsReplica": true,
 	"instanceVariables": [],
-	"behaviorTypes": [],
+	"behaviorTypes": [
+		{
+			"behaviorId": "Timer",
+			"name": "Timer",
+			"sid": 747448409725827
+		}
+	],
 	"effectTypes": []
 }

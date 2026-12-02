@@ -5,7 +5,7 @@
 			"eventType": "variable",
 			"name": "DEFAULT_JUMP_STRENGTH",
 			"type": "number",
-			"initialValue": "650",
+			"initialValue": "700",
 			"comment": "",
 			"isStatic": false,
 			"isConstant": true,
@@ -30,6 +30,16 @@
 			"isStatic": false,
 			"isConstant": true,
 			"sid": 864443658561799
+		},
+		{
+			"eventType": "variable",
+			"name": "hasWon",
+			"type": "boolean",
+			"initialValue": "false",
+			"comment": "",
+			"isStatic": false,
+			"isConstant": false,
+			"sid": 575650311603761
 		},
 		{
 			"functionName": "SetDirectionRight",
@@ -235,7 +245,36 @@
 					}
 				}
 			],
-			"sid": 127302289288490
+			"sid": 127302289288490,
+			"children": [
+				{
+					"eventType": "block",
+					"conditions": [
+						{
+							"id": "compare-speed",
+							"objectClass": "PlayerChair",
+							"sid": 691343878313362,
+							"behaviorType": "Platform",
+							"parameters": {
+								"comparison": 4,
+								"speed": "10"
+							}
+						}
+					],
+					"actions": [
+						{
+							"id": "set-vector-y",
+							"objectClass": "PlayerChair",
+							"sid": 526954387181251,
+							"behaviorType": "Platform",
+							"parameters": {
+								"vector-y": "PlayerChair.Physics.VelocityY"
+							}
+						}
+					],
+					"sid": 787536194626707
+				}
+			]
 		},
 		{
 			"functionName": "OnDeath",
@@ -647,6 +686,12 @@
 						"comparison": 2,
 						"second-value": "10"
 					}
+				},
+				{
+					"id": "is-enabled",
+					"objectClass": "PlayerChair",
+					"sid": 492809846855031,
+					"behaviorType": "Physics"
 				}
 			],
 			"actions": [
@@ -1132,6 +1177,143 @@
 				}
 			],
 			"sid": 378922417756618
+		},
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "on-start-of-layout",
+					"objectClass": "System",
+					"sid": 503609145663529
+				}
+			],
+			"actions": [
+				{
+					"id": "start-timer",
+					"objectClass": "Timer",
+					"sid": 880404815745229,
+					"behaviorType": "Timer",
+					"parameters": {
+						"duration": "1.0",
+						"type": "regular",
+						"tag": "\"wait\""
+					}
+				},
+				{
+					"id": "set-text",
+					"objectClass": "Timer",
+					"sid": 676443806595880,
+					"parameters": {
+						"text": "time"
+					}
+				},
+				{
+					"id": "set-visible",
+					"objectClass": "Timer_victory",
+					"sid": 810106613289497,
+					"parameters": {
+						"visibility": "invisible"
+					}
+				}
+			],
+			"sid": 605969148856285
+		},
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "every-tick",
+					"objectClass": "System",
+					"sid": 870463232676375
+				}
+			],
+			"actions": [
+				{
+					"id": "set-text",
+					"objectClass": "Timer",
+					"sid": 123452781161280,
+					"parameters": {
+						"text": "time"
+					}
+				},
+				{
+					"id": "set-position",
+					"objectClass": "Timer",
+					"sid": 564560414391685,
+					"parameters": {
+						"x": "ViewportRight(\"Ebene 0\") - 100",
+						"y": "ViewportTop(\"Ebene 0\") + 100"
+					}
+				},
+				{
+					"id": "set-position",
+					"objectClass": "Timer_victory",
+					"sid": 246004223876905,
+					"parameters": {
+						"x": "ViewportMidX(\"Ebene 0\")",
+						"y": "ViewportMidY(\"Ebene 0\")"
+					}
+				}
+			],
+			"sid": 367155299124110
+		},
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "is-overlapping-another-object",
+					"objectClass": "PlayerChair",
+					"sid": 520054723141294,
+					"parameters": {
+						"object": "Block_Victory"
+					}
+				},
+				{
+					"id": "compare-boolean-eventvar",
+					"objectClass": "System",
+					"sid": 771835807949414,
+					"parameters": {
+						"variable": "hasWon"
+					},
+					"isInverted": true
+				}
+			],
+			"actions": [
+				{
+					"id": "set-boolean-eventvar",
+					"objectClass": "System",
+					"sid": 912655169640568,
+					"parameters": {
+						"variable": "hasWon",
+						"value": "true"
+					}
+				},
+				{
+					"id": "set-text",
+					"objectClass": "Timer_victory",
+					"sid": 502154118081789,
+					"parameters": {
+						"text": "time"
+					}
+				},
+				{
+					"id": "set-visible",
+					"objectClass": "Timer",
+					"sid": 885508393782577,
+					"parameters": {
+						"visibility": "invisible"
+					}
+				},
+				{
+					"id": "set-visible",
+					"objectClass": "Timer_victory",
+					"sid": 839732620691440,
+					"parameters": {
+						"visibility": "visible"
+					}
+				}
+			],
+			"sid": 416179417286034
 		}
 	],
 	"sid": 402757230156969
