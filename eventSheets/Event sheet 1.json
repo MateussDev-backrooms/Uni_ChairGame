@@ -1244,15 +1244,6 @@
 						"x": "ViewportRight(\"Ebene 0\") - 100",
 						"y": "ViewportTop(\"Ebene 0\") + 100"
 					}
-				},
-				{
-					"id": "set-position",
-					"objectClass": "Timer_victory",
-					"sid": 246004223876905,
-					"parameters": {
-						"x": "ViewportMidX(\"Ebene 0\")",
-						"y": "ViewportMidY(\"Ebene 0\")"
-					}
 				}
 			],
 			"sid": 367155299124110
