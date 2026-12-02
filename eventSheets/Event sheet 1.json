@@ -235,36 +235,7 @@
 					}
 				}
 			],
-			"sid": 127302289288490,
-			"children": [
-				{
-					"eventType": "block",
-					"conditions": [
-						{
-							"id": "compare-speed",
-							"objectClass": "PlayerChair",
-							"sid": 519486273145124,
-							"behaviorType": "Platform",
-							"parameters": {
-								"comparison": 4,
-								"speed": "10"
-							}
-						}
-					],
-					"actions": [
-						{
-							"id": "set-vector-y",
-							"objectClass": "PlayerChair",
-							"sid": 548957719612269,
-							"behaviorType": "Platform",
-							"parameters": {
-								"vector-y": "PlayerChair.Physics.VelocityY"
-							}
-						}
-					],
-					"sid": 194639900129265
-				}
-			]
+			"sid": 127302289288490
 		},
 		{
 			"functionName": "OnDeath",
@@ -676,12 +647,6 @@
 						"comparison": 2,
 						"second-value": "10"
 					}
-				},
-				{
-					"id": "is-enabled",
-					"objectClass": "PlayerChair",
-					"sid": 832128223165630,
-					"behaviorType": "Physics"
 				}
 			],
 			"actions": [
@@ -1167,75 +1132,6 @@
 				}
 			],
 			"sid": 378922417756618
-		},
-		{
-			"eventType": "block",
-			"conditions": [
-				{
-					"id": "every-tick",
-					"objectClass": "System",
-					"sid": 182677851249654
-				}
-			],
-			"actions": [
-				{
-					"id": "set-text",
-					"objectClass": "Timer",
-					"sid": 299015454538643,
-					"parameters": {
-						"text": "\"\""
-					}
-				},
-				{
-					"id": "append-text",
-					"objectClass": "Timer",
-					"sid": 985734048910140,
-					"parameters": {
-						"text": "time%60"
-					}
-				},
-				{
-					"id": "append-text",
-					"objectClass": "Timer",
-					"sid": 645810728217179,
-					"parameters": {
-						"text": "\":\""
-					}
-				},
-				{
-					"id": "append-text",
-					"objectClass": "Timer",
-					"sid": 981354382516201,
-					"parameters": {
-						"text": "(floor(time) - (time%60 * 60)) < 10 ? \"0\" : \"\""
-					}
-				},
-				{
-					"id": "append-text",
-					"objectClass": "Timer",
-					"sid": 629702152691459,
-					"parameters": {
-						"text": "floor(floor(time) - (time%60 * 60))"
-					}
-				},
-				{
-					"id": "append-text",
-					"objectClass": "Timer",
-					"sid": 385032972636673,
-					"parameters": {
-						"text": "\":\""
-					}
-				},
-				{
-					"id": "append-text",
-					"objectClass": "Timer",
-					"sid": 597530223811665,
-					"parameters": {
-						"text": "(time - floor(time)) * 10"
-					}
-				}
-			],
-			"sid": 378451502438852
 		}
 	],
 	"sid": 402757230156969
