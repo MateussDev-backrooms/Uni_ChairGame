@@ -66,10 +66,10 @@
 			{
 				"frames": [
 					{
-						"width": 96,
+						"width": 92,
 						"height": 128,
 						"originX": 0.5,
-						"originY": 0.5,
+						"originY": 1,
 						"originalSource": "",
 						"exportFormat": "lossless",
 						"exportQuality": 0.8,
@@ -77,13 +77,13 @@
 						"imageSpriteId": 1782547,
 						"collisionPoly": {
 							"points": [
-								0.19228515624999998,
-								0.2810546875,
-								0.7495442708333329,
-								0.2830078124999999,
-								0.7538736979166669,
 								1,
-								0.1984375,
+								0.3153587443946189,
+								1,
+								0.3232062780269054,
+								1,
+								1,
+								1,
 								1
 							]
 						},
@@ -91,8 +91,8 @@
 						"imagePoints": [
 							{
 								"name": "BearTrap",
-								"x": 0.5520833333333334,
-								"y": 0.671875
+								"x": 0.5,
+								"y": 1
 							}
 						],
 						"duration": 1,
@@ -101,8 +101,8 @@
 					{
 						"width": 96,
 						"height": 128,
-						"originX": 0.5,
-						"originY": 0.5,
+						"originX": 0.4791666666666667,
+						"originY": 1,
 						"originalSource": "",
 						"exportFormat": "lossless",
 						"exportQuality": 0.8,
@@ -110,14 +110,14 @@
 						"imageSpriteId": 8332924,
 						"collisionPoly": {
 							"points": [
-								0.0020833333333333337,
-								0.4489501953125,
-								0.9941080729166668,
-								0.4630126953125,
-								0.9849934895833332,
-								0.7357910156250004,
-								0.006510416666666667,
-								0.7424072265625004
+								0,
+								0,
+								1,
+								0,
+								1,
+								0,
+								0,
+								0.023999264249420886
 							]
 						},
 						"useCollisionPoly": true,
@@ -138,8 +138,8 @@
 					{
 						"width": 150,
 						"height": 150,
-						"originX": 0.5,
-						"originY": 0.5,
+						"originX": 0.4666666666666667,
+						"originY": 0.8466666666666667,
 						"originalSource": "",
 						"exportFormat": "lossless",
 						"exportQuality": 0.8,

@@ -21,9 +21,9 @@
 				"frames": [
 					{
 						"width": 64,
-						"height": 64,
-						"originX": 0.5,
-						"originY": 0.5,
+						"height": 128,
+						"originX": 0.49614791987673346,
+						"originY": 0.5472287275565965,
 						"originalSource": "",
 						"exportFormat": "lossless",
 						"exportQuality": 0.8,
@@ -31,10 +31,10 @@
 						"imageSpriteId": 9542123,
 						"collisionPoly": {
 							"points": [
-								0.00103759765625,
-								0.19964599609375,
-								0.99652099609375,
-								0.206695556640625,
+								0,
+								0.09704942427790789,
+								1,
+								0.10761551034348166,
 								1,
 								1,
 								0,
